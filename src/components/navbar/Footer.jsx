@@ -1,6 +1,7 @@
 import twitterButton from "/src/assets/icon_Twitter.png";
 import youtubeButton from "/src/assets/icon_Youtube.png";
 import facebookButton from "/src/assets/icon_Facebook.png";
+import menuButton from "/src/assets/icon_Menu.png";
 import "./Footer.css";
 
 const Footer = () => {
@@ -17,6 +18,7 @@ const Footer = () => {
         <li>Gallery</li>
         <li>Subscribe</li>
       </ul>
+      <img className="icon-Menu" src={menuButton} alt="menu button" />
     </div>
   );
 };
